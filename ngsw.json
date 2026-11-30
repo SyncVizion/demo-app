@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1795204828708,
+  "timestamp": 1796049977017,
   "index": "/index.html",
   "assetGroups": [
     {
@@ -54,7 +54,7 @@
     "/assets/images/payments/visa.png": "b9236a1c103440b90252777665065bdfe190e4cd",
     "/assets/images/pokemon-back.png": "4236a31547a801f89eb0063d1c9f86aa5c4bca79",
     "/assets/images/pokemon-icon.png": "4a17b1367c9abe8776f746594e5f73c64339e7eb",
-    "/index.html": "c07257beef41a6570fd068dfaccb307355644655",
+    "/index.html": "505738c8bb7ff17e35050a6eb55a154d5bbfa843",
     "/main-MLHRA7N7.js": "a862c53d7dd216d8fea87e2235be7c622bb8e782",
     "/manifest.webmanifest": "b7078c66cea479c206f0805dc912bbe6e4bfa607",
     "/polyfills-RONBT3RY.js": "e2fc940497ab57ce4c244eac30093b88a7f37d06",
