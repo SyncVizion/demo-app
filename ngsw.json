@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1796748915679,
+  "timestamp": 1796760777958,
   "index": "/index.html",
   "assetGroups": [
     {
@@ -12,11 +12,11 @@
       },
       "urls": [
         "/index.html",
-        "/main-ZU5DBNVP.js",
+        "/main-PMWG2JFY.js",
         "/manifest.webmanifest",
         "/polyfills-RONBT3RY.js",
         "/scripts-TTWY4XDY.js",
-        "/styles-YX3AP3ZG.css"
+        "/styles-NQDZQEDT.css"
       ],
       "patterns": []
     },
@@ -54,12 +54,12 @@
     "/assets/images/payments/visa.png": "b9236a1c103440b90252777665065bdfe190e4cd",
     "/assets/images/pokemon-back.png": "4236a31547a801f89eb0063d1c9f86aa5c4bca79",
     "/assets/images/pokemon-icon.png": "4a17b1367c9abe8776f746594e5f73c64339e7eb",
-    "/index.html": "a85300e6d1b989228ed66e91adca60ad765c88a2",
-    "/main-ZU5DBNVP.js": "0840514c2ed42d3b39a945ae6663fab7df1f1b55",
+    "/index.html": "73025b65f27ce3829bf0cf16f36db4b2c5b81e4c",
+    "/main-PMWG2JFY.js": "97b5dd9b2a297194fb39d61e82db3b66fb1843ce",
     "/manifest.webmanifest": "b7078c66cea479c206f0805dc912bbe6e4bfa607",
     "/polyfills-RONBT3RY.js": "e2fc940497ab57ce4c244eac30093b88a7f37d06",
     "/scripts-TTWY4XDY.js": "59aa489af6324127a3d773836250da08639d4b26",
-    "/styles-YX3AP3ZG.css": "b3ca38190d04d5d47b610156eefa6b672dcb712a"
+    "/styles-NQDZQEDT.css": "d0b21676dbcd2a900443743891130a656e5d3fd4"
   },
   "navigationUrls": [
     {
